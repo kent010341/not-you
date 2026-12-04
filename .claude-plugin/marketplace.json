@@ -11,6 +11,11 @@
       "name": "usability-review",
       "source": "./plugins/usability-review",
       "description": "可用性紅隊審查：以一般使用者的經驗直覺測試介面，找出需要停下來思考的可用性風險；可分析截圖、UI 描述，或自行用瀏覽器操作網址與本機 app；模型改完 UI 後也能自行呼叫，參與修改與測試的循環"
+    },
+    {
+      "name": "overfit-review",
+      "source": "./plugins/overfit-review",
+      "description": "修正過度擬合的紅隊審查：避免修正落入 Goodhart's Law（只讓眼前個案過關）。實作前審修正 plan（個案化、改量尺、單次失誤不必立規則），修正後交給 subagent 用主對話看不到的案例測試；模型寫完 plan 或修完後也能自行呼叫，參與修正循環"
     }
   ]
 }

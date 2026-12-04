@@ -1,0 +1,8 @@
+{
+  "name": "overfit-review",
+  "description": "修正過度擬合的紅隊審查角色合集；目前含 goodhart-plan-check（實作前審修正 plan 是否只針對個案）與 goodhart-holdout-test（修正後用主對話看不到的案例測試）",
+  "version": "0.1.0",
+  "author": {
+    "name": "Kent010341"
+  }
+}
