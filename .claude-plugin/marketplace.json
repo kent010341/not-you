@@ -1,0 +1,16 @@
+{
+  "name": "not-you",
+  "owner": {
+    "name": "Kent010341"
+  },
+  "metadata": {
+    "description": "Red-team roles for whoever built it. The reviewer is not you."
+  },
+  "plugins": [
+    {
+      "name": "usability-review",
+      "source": "./plugins/usability-review",
+      "description": "可用性紅隊審查：以一般使用者的經驗直覺測試介面，找出需要停下來思考的可用性風險；可分析截圖、UI 描述，或自行用瀏覽器操作網址與本機 app；模型改完 UI 後也能自行呼叫，參與修改與測試的循環"
+    }
+  ]
+}
